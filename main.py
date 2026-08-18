@@ -6507,6 +6507,8 @@ if __name__ == "__main__":
     _icon_path = _resource_path(os.path.join("assets", "icon.ico"))
     if os.path.exists(_icon_path):
         from PySide6.QtGui import QIcon
+import utils.transport
+import utils.session
         app.setWindowIcon(QIcon(_icon_path))
 
     # Hand over from the bootloader's splash to the Qt one, which can keep
